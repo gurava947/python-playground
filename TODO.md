@@ -1,0 +1,21 @@
+# TODO
+
+- [x] Persist code, testcase data, and submission history through the Express backend.
+- [x] Execute Python with Pyodide and provide live editor diagnostics, syntax coloring, and autocomplete.
+- [x] Auto-load importable packages from the Pyodide-compatible package index before execution.
+- [x] Grow input/expected-output fields with their content and show a prominent actual-output review after Run.
+- [x] Show submitted testcase diagnostics only after Submit, inside the testcase card, with per-case input, expected/actual output, status, and runtime.
+- [x] Keep the overall pass/fail summary at the bottom of the testcase card; Cancel restores editable inputs.
+- [x] Display newest-first submission history in one centered table with 13px Date, Runtime, Language, Status, and Cases values; omit serial numbers and vertical separators.
+- [x] Retain up to 50 recent submission snapshots so older user history is not silently truncated too soon.
+- [x] Load selected history code/testcases into the editor/panel, highlight the row, and show a ready-to-run message.
+- [x] Allow broad pointer/keyboard pane resizing, icon-rail collapse, and divider resizing while editor-focus mode is active.
+- [x] Align notices to the resizable code pane and keep testcase/output content fluid at full pane width.
+- [x] Enlarge editor toolbar and navigation controls; verify the production build.
+- [x] Provide a browser-persisted 11-theme editor palette, including five red-family palettes.
+- [x] Add custom color dots, a color picker, RGB sliders, and Hex input; theme-match testcase/output/completion surfaces.
+- [x] Persist the app light/dark selection across refreshes and compare expected output without trimming spaces or punctuation.
+- [x] Improve autocomplete with local/common identifiers and a function template; keep a tappable close control visible.
+- [x] Add a custom accessible theme dropdown with color previews, selected-state styling, outside-click/Escape dismissal, mobile-safe viewport positioning, and a bordered runtime clock icon.
+- [x] Scale phone typography, editor font, icons, buttons, cards, and spacing for narrow screens while keeping desktop sizing unchanged.
+- [x] Highlight the saved-submission loading instruction row at the bottom of history.
