@@ -1,4 +1,13 @@
-# Python & JavaScript Coding Playground
+# Python and JavaScript Coding Playground
+
+A code editor that runs and tests Python 3.10 and JavaScript in the browser.
+
+**[Open the live app](https://python-playground-chi.vercel.app/)** | [More projects by Guravaiah Kukka](https://guravaportfolio.vercel.app/)
+
+- Python 3.10 in the browser through WebAssembly, and JavaScript in an isolated frame.
+- Test cases, live error checks, autosave and a history of the last 50 submissions.
+
+**Built with:** React.js, TypeScript, Python, Pyodide, Express.js
 
 A responsive React 19 and TypeScript coding playground with browser-side Python 3.10 execution through Pyodide, an isolated iframe-based JavaScript runner, and an Express API for saved code, test cases, and submission history.
 
